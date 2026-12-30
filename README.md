@@ -12,19 +12,19 @@ Consider minimization with integer costs and an attainable value $U$. Two algori
 
 The checker sees the same public inputs in both cases. On a fixed instance, the shortest acceptable proof is therefore the same. The open question behind these drafts is how access to the point affects the work of **finding** such a proof.
 
-## Three manuscripts
+## Three manuscripts (R2)
 
-1. **[A quasipolynomial simulation of Stabbing Planes by Cutting Planes on the Boolean cube](SP_CP_R1.pdf)** · 17 pages
+1. **[A quasipolynomial simulation of Stabbing Planes by Cutting Planes on the Boolean cube](SP_CP_R2.pdf)** · 21 pages
 
    How expensive is it to convert a branching proof with large integer coefficients into a proof using single inequalities? Theorem 1 and §§2–3 are the main places to check the treatment of empty branches and total bit cost.
 
-2. **[Assignment extraction from Cutting Planes and branching proofs of Resolution lower bounds](PAP_Extraction_R1.pdf)** · 14 pages
+2. **[Assignment extraction from Cutting Planes and branching proofs of Resolution lower bounds](PAP_Extraction_R2.pdf)** · 20 pages
 
-   When can a proof of a lower bound reveal a satisfying assignment? Theorems 1–2 propose two direct extraction algorithms. The position counts in §§5–6 and the return to earlier branches in §8 deserve close scrutiny.
+   When can a proof of a lower bound reveal a satisfying assignment? Theorems 1–2 propose two direct extraction algorithms. Theorem 17 in §10 proposes a way to use larger samples so that the same quartic position bound suffices for both branching trees and Cutting Planes.
 
-3. **[What an incumbent contributes to an optimality proof in cubic vertex cover](Cubic_Certificates_R1.pdf)** · 20 pages
+3. **[Proving the last unit in cubic vertex cover](Cubic_Certificates_R2.pdf)** · 25 pages
 
-   This is the starting point for readers interested in the original optimization question. Theorems 2 and 7 examine proof generation on constructed graph families. Do the arguments cover every candidate in the stated domain?
+   This is the starting point for readers interested in the original optimization question. Theorems 1 and 2 examine the difficulty of closing a one-unit gap after the first closure. Theorem 5 asks when a proof generator can dispense with the incumbent.
 
 ## Research process and feedback
 
